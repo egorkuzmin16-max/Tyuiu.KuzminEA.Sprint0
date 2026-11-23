@@ -16,8 +16,13 @@
     <Project Path="Tyuiu.KuzminEA.Sprint0.Task3.V0/Tyuiu.KuzminEA.Sprint0.Task3.V0.csproj" Id="cf08ffce-ab80-43aa-8a7a-91f41ccc3db7" />
   </Folder>
   <Folder Name="/Task4/">
-    <Project Path="Tyuiu.KuzminEA.Sprint0.Task4.V0./Tyuiu.KuzminEA.Sprint0.Task4.V0.csproj" Id="753c73a5-400d-4bee-8700-2cf9441a37c3" />
     <Project Path="Tyuiu.KuzminEA.Sprint0.Task4.V0.Lib/Tyuiu.KuzminEA.Sprint0.Task4.V0.Lib.csproj" Id="b2f1f2bc-cda0-401c-a662-7488599f1e69" />
     <Project Path="Tyuiu.KuzminEA.Sprint0.Task4.V0.Test/Tyuiu.KuzminEA.Sprint0.Task4.V0.Test.csproj" Id="1532d53e-b0c4-4f82-bc96-37d13bd3bd4e" />
+    <Project Path="Tyuiu.KuzminEA.Sprint0.Task4.V0/Tyuiu.KuzminEA.Sprint0.Task4.V0.csproj" Id="753c73a5-400d-4bee-8700-2cf9441a37c3" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.KuzminEA.Sprint0.Task5.V0.Lib/Tyuiu.KuzminEA.Sprint0.Task5.V0.Lib.csproj" Id="b1c9cc57-c212-4202-bcf2-ca503e67efc9" />
+    <Project Path="Tyuiu.KuzminEA.Sprint0.Task5.V0.Test/Tyuiu.KuzminEA.Sprint0.Task5.V0.Test.csproj" Id="2c088677-ee4d-4de1-8e3c-a5018bb403de" />
+    <Project Path="Tyuiu.KuzminEA.Sprint0.Task5.V0/Tyuiu.KuzminEA.Sprint0.Task5.V0.csproj" Id="635879de-25fb-4dfa-be3b-6b279adb6696" />
   </Folder>
 </Solution>
